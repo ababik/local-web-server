@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "name": "local-web-server",
+  "version": "1.0.0",
+  "scripts": {
+    "cert": "openssl req -nodes -new -x509 -keyout local-web-server.key -out local-web-server.cert -subj '/CN=localhost'"
+  },
+  "devDependencies": {
+    "express": "5.1.0",
+    "serve-index": "1.9.1"
+  }
+}
